@@ -92,7 +92,9 @@
   .brand svg { width: 30px; height: 30px; flex: none; }
   .brand-name { font-family: 'Source Serif 4', serif; font-size: 1.45rem; font-weight: 600; color: var(--ink); }
   .brand-name span { font-weight: 400; }
-  .menu { display: flex; gap: 30px; }
+  .menu { display: flex; gap: 26px; }
+  .menu a, .brand-name, .nav-cta { white-space: nowrap; }
+  @media (max-width: 1240px) { .menu { gap: 16px; } .menu a { letter-spacing: 0.08em; } }
   .menu a { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; padding: 6px 0; border-bottom: 1px solid transparent; transition: border-color .2s; }
   .menu a:hover { border-color: var(--accent); }
 
@@ -292,7 +294,7 @@
   .foot a:hover { color: var(--white); }
   .legal { padding-top: 26px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 0.8rem; }
 
-  @media (max-width: 1020px) {
+  @media (max-width: 1140px) {
     .menu { display: none; }
     .vgrid { grid-template-columns: 1fr 1fr; }
   }
@@ -383,6 +385,7 @@
       <span class="brand-name">Datum <span>Norte</span></span>
     </a>
     <div class="menu">
+      <a href="#video">Ver video</a>
       <a href="#oferta">La oferta</a>
       <a href="#practicas">Qué resolvemos</a>
       <a href="#socios">Socios</a>
